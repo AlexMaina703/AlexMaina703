@@ -1,166 +1,134 @@
-<div align="center">
+# Alex Maina Njeri
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F75C03&center=true&vCenter=true&width=600&lines=Software+Engineer;Android+Developer;Kotlin+Multiplatform;Java+Backend+Engineer" alt="Typing SVG" />
+### Software Engineer | Android Development | Kotlin Multiplatform | Java Backend Engineering
 
-### Alex Maina Njeri
-📍 Nyeri, Kenya | 📧 [alexmaina703@gmail.com](mailto:alexmaina703@gmail.com)
-
-<!-- Profile Views & Social Badges -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AlexMaina703&label=Profile%20Views&color=F75C03&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/AlexMaina703">
-    <img src="https://img.shields.io/badge/GitHub-AlexMaina703-181717?style=for-the-badge&logo=github" />
-  </a>
+<p align="left">
   <a href="mailto:alexmaina703@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <a href="https://github.com/AlexMaina703">
+    <img src="https://img.shields.io/badge/GitHub-AlexMaina703-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Kenya-008000?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Kenya" />
 </p>
 
-</div>
+---
+
+## About Me
+
+I am a **Software Engineer** with a BSc in Software Engineering from Murang'a University of Technology (Second Class Upper Division), passionate about designing, developing and delivering software solutions that solve real-world problems.
+
+My primary specialization is **Android application development**, with a strong focus on Kotlin, Jetpack Compose, modern application architecture and API integration.
+
+Beyond mobile development, I have expanded my engineering capabilities into **Java backend development using Spring Boot and Spring Data JPA**, relational and NoSQL database systems, and Kotlin Multiplatform.
+
+I have independently developed an e-commerce backend using Java and Spring Boot, working with database technologies including MySQL and PostgreSQL, while also gaining experience with MongoDB. I enjoy understanding the complete software development lifecycle, from designing the user interface and application architecture to implementing backend services and managing data persistence.
+
+I also believe that strong engineering fundamentals are just as important as framework knowledge. I actively solve Data Structures and Algorithms problems on LeetCode and am currently undertaking Princeton University's Algorithms course on Coursera to strengthen my problem-solving and computer science fundamentals.
+
+**My engineering interests revolve around building scalable applications, writing maintainable code, understanding system architecture and continuously improving my problem-solving abilities.**
 
 ---
 
-## 🚀 About Me
+## Technical Skills
 
-Hello! I'm **Alex Maina Njeri**, a Software Engineer with a BSc in Software Engineering from Murang'a University of Technology. I am passionate about designing and building software solutions that solve practical problems.
+### Programming Languages
 
-My primary specialization is **Android application development**, where I work with Kotlin, Jetpack Compose, modern Android architecture, and RESTful API integration. Over time, I have expanded my capabilities into backend engineering, database architecture, and cross-platform application development.
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,java,sql" alt="Kotlin, Java and SQL" />
+</p>
 
-> *"Becoming a better software engineer goes beyond knowing a programming language. It involves understanding how systems work, designing maintainable architectures, managing data effectively, and delivering software people can depend on."*
+### Android & Mobile Development
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,firebase" alt="Android Studio and Firebase" />
+</p>
 
-## 🛠️ Technology Stack
+- Kotlin and Jetpack Compose
+- Android SDK and Material Design 3
+- MVVM and Clean Architecture
+- Dependency Injection (Hilt)
+- Kotlin Coroutines, Flow and StateFlow
+- RESTful API integration (Retrofit)
+- Local persistence (Room and SQLite)
+- Offline-first application architecture
+- Paging 3 and RemoteMediator
+- Background processing with WorkManager
 
-<div align="center">
-  <!-- Skill Icons -->
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,spring,postgres,mysql,mongodb,firebase,git,github,gradle,idea&theme=dark" />
-</div>
-<br>
+### Kotlin Multiplatform
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Kotlin, Java, SQL |
-| **Android** | Jetpack Compose, Android SDK, Material Design 3 |
-| **Cross-platform** | Kotlin Multiplatform (KMP), Compose Multiplatform |
-| **Backend** | Spring Boot, Spring Data JPA, Hibernate |
-| **Networking** | Retrofit, REST APIs, Ktor |
-| **Databases** | MySQL, PostgreSQL, MongoDB, Room, SQLite, Firestore |
-| **Architecture** | MVVM, Clean Architecture, Repository Pattern |
-| **Async** | Coroutines, Flow, StateFlow |
-| **Tools** | Git, GitHub, Gradle, IntelliJ IDEA, Android Studio |
+- Kotlin Multiplatform (KMP)
+- Compose Multiplatform
+- Shared business logic and data layers
+- Ktor client and cross-platform networking
+- Cross-platform application architecture
 
----
+### Backend Development
 
-## 💻 What I Do
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,java" alt="Spring Boot and Java" />
+</p>
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>📱 Android Development</h3>
-      <p>Building modern, maintainable applications using Kotlin and Jetpack Compose.</p>
-      <ul>
-        <li>Material Design 3 & MVVM</li>
-        <li>Dependency Injection with Hilt</li>
-        <li>Offline-first architecture (Room & WorkManager)</li>
-        <li>Paging 3 & RemoteMediator</li>
-      </ul>
-    </td>
-    <td width="50%">
-      <h3>🌍 Kotlin Multiplatform (KMP)</h3>
-      <p>Expanding expertise to share business logic across platforms.</p>
-      <ul>
-        <li>Compose Multiplatform</li>
-        <li>Shared business logic & data layers</li>
-        <li>Cross-platform networking (Ktor)</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>⚙️ Backend Engineering</h3>
-      <p>Designing robust server-side systems with Java and Spring Boot.</p>
-      <ul>
-        <li>RESTful API development</li>
-        <li>Spring Data JPA & Hibernate</li>
-        <li>Entity relationships & ORM</li>
-        <li>Database integration (MySQL, PostgreSQL, MongoDB)</li>
-      </ul>
-    </td>
-    <td width="50%">
-      <h3>🗄️ Database Engineering</h3>
-      <p>Designing and managing data with integrity and efficiency.</p>
-      <ul>
-        <li>Relational (MySQL, PostgreSQL, SQLite)</li>
-        <li>NoSQL (MongoDB, Firestore)</li>
-        <li>Database normalization & optimization</li>
-        <li>Local caching & synchronization</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate and ORM
+- REST API development
+- Entity relationships and database persistence
+- Layered architecture (Controller, Service and Repository)
+- DTOs and request/response modelling
+- Backend application development
+
+### Databases & Data Management
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase" alt="MySQL, PostgreSQL, MongoDB, SQLite and Firebase" />
+</p>
+
+- **Relational:** MySQL, PostgreSQL, SQLite and Room
+- **NoSQL:** MongoDB and Firebase Firestore
+- Database design and modelling
+- Data integrity and relationships
+- SQL queries and database operations
+- Data persistence and synchronization
+- Database management and administration
+
+### Development Tools & Practices
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gradle,idea,androidstudio,linux" alt="Git, GitHub, Gradle, IntelliJ IDEA, Android Studio and Linux" />
+</p>
+
+- Git and GitHub
+- Gradle
+- Android Studio
+- IntelliJ IDEA
+- JUnit and Mockito
+- Clean Code and SOLID principles
+- Modular and maintainable architecture
+- Software testing and debugging
 
 ---
 
-## 🏆 Selected Projects
+## What I Build
 
-### 💰 Chama Trust – Group Financial Management System
-*A financial management application designed to improve transparency in community savings groups.*
-- **Tech Stack:** Kotlin, Jetpack Compose, Room, Firebase, Hilt, WorkManager, Clean Architecture.
-- **Features:** Member contributions, financial ledger, meeting reports, offline data storage, background sync, role-based administration.
-
-### 🛒 ShopSmart – E-Commerce Mobile Application
-*An Android e-commerce application focused on product discovery and reactive state management.*
-- **Tech Stack:** Kotlin, Jetpack Compose, Room, Retrofit, Coroutines, StateFlow, Paging 3.
-- **Features:** Product browsing, REST API integration, offline caching, reactive UI, remote/local synchronization.
-
-### 🛍️ ShopEasy – E-Commerce Backend
-*A backend engineering project implementing server-side e-commerce functionality.*
-- **Tech Stack:** Java, Spring Boot, Spring Data JPA, MySQL, PostgreSQL, MongoDB.
-- **Features:** Complete backend ecosystem focusing on server-side business logic, API endpoints, and database persistence.
+| Area | Engineering Focus |
+|---|---|
+| **Android Applications** | Modern mobile applications using Kotlin, Jetpack Compose and Clean Architecture. |
+| **Cross-platform Applications** | Shared business logic and multiplatform development using Kotlin Multiplatform. |
+| **Backend Systems** | RESTful backend services, business logic and persistence using Java and Spring Boot. |
+| **Database Systems** | Relational and NoSQL database design, data modelling and management. |
+| **Software Architecture** | Maintainable, modular and scalable application architecture. |
 
 ---
 
-## 🧠 Problem Solving & CS Fundamentals
+## Featured Projects
 
-I actively practice Data Structures and Algorithms to strengthen my problem-solving abilities and write efficient code.
+### 1. Chama Trust – Group Financial Management System
 
-<div align="center">
-  <img src="https://img.shields.io/badge/LeetCode-Practice-F89F1B?style=for-the-badge&logo=leetcode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Coursera-Princeton%20Algorithms-0056D2?style=for-the-badge&logo=coursera&logoColor=white" />
-</div>
-<br>
+A financial management application designed to improve transparency, accountability and record-keeping in community savings groups.
 
-<details>
-  <summary><b>📚 Click to view current learning areas & DSA topics</b></summary>
-  <br>
-  <ul>
-    <li>Arrays, Strings, HashMaps, HashSets</li>
-    <li>Linked Lists, Stacks, Queues</li>
-    <li>Trees, Binary Search Trees, Heaps, Priority Queues</li>
-    <li>Sorting, Searching, Recursion, Backtracking</li>
-    <li>Graph Algorithms, Dynamic Programming</li>
-    <li>Time & Space Complexity, Big-O Notation</li>
-  </ul>
-</details>
+**Technology Stack:** Kotlin, Jetpack Compose, Room, Firebase, Hilt, WorkManager and Clean Architecture.
 
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlexMaina703&show_icons=true&theme=radical&hide_border=true" alt="Alex's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexMaina703&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="48%" />
-</div>
-
----
-
-<div align="center">
-  <h3>Building. Learning. Solving Problems. Improving Every Day.</h3>
-  <p>I am particularly interested in opportunities involving Android development, Kotlin Multiplatform, and Backend development.</p>
-  
-  <a href="mailto:alexmaina703@gmail.com">
-    <img src="https://img.shields.io/badge/Get_in_Touch-alexmaina703@gmail.com-F75C03?style=for-the-badge&logo=minutemailer&logoColor=white" />
-  </a>
-</div>
+**Key Features:**
+- Member contributions and
