@@ -1,10 +1,10 @@
 # Alex Maina Njeri
 
-### Software Engineer | Android Development | Kotlin Multiplatform | Java Backend Engineering
+**Software Engineer** · **Android & Kotlin Multiplatform** · **Java & Spring Boot Backend**
 
 <p align="left">
   <a href="mailto:alexmaina703@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-alexmaina703%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/AlexMaina703">
     <img src="https://img.shields.io/badge/GitHub-AlexMaina703-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
@@ -16,119 +16,119 @@
 
 ## About Me
 
-I am a **Software Engineer** with a BSc in Software Engineering from Murang'a University of Technology (Second Class Upper Division), passionate about designing, developing and delivering software solutions that solve real-world problems.
+I am a Software Engineer with a **BSc in Software Engineering** from **Murang'a University of Technology** (Second Class Upper Division). I build reliable, offline-capable mobile applications and backend services that solve practical problems across the full stack.
 
-My primary specialization is **Android application development**, with a strong focus on Kotlin, Jetpack Compose, modern application architecture and API integration.
-
-Beyond mobile development, I have expanded my engineering capabilities into **Java backend development using Spring Boot and Spring Data JPA**, relational and NoSQL database systems, and Kotlin Multiplatform.
-
-I have independently developed an e-commerce backend using Java and Spring Boot, working with database technologies including MySQL and PostgreSQL, while also gaining experience with MongoDB. I enjoy understanding the complete software development lifecycle, from designing the user interface and application architecture to implementing backend services and managing data persistence.
-
-I also believe that strong engineering fundamentals are just as important as framework knowledge. I actively solve Data Structures and Algorithms problems on LeetCode and am currently undertaking Princeton University's Algorithms course on Coursera to strengthen my problem-solving and computer science fundamentals.
-
-**My engineering interests revolve around building scalable applications, writing maintainable code, understanding system architecture and continuously improving my problem-solving abilities.**
-
----
-
-## Technical Skills
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,sql" alt="Kotlin, Java and SQL" />
-</p>
-
-### Android & Mobile Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,firebase" alt="Android Studio and Firebase" />
-</p>
-
-- Kotlin and Jetpack Compose
-- Android SDK and Material Design 3
-- MVVM and Clean Architecture
-- Dependency Injection (Hilt)
-- Kotlin Coroutines, Flow and StateFlow
-- RESTful API integration (Retrofit)
-- Local persistence (Room and SQLite)
-- Offline-first application architecture
-- Paging 3 and RemoteMediator
-- Background processing with WorkManager
-
-### Kotlin Multiplatform
-
-- Kotlin Multiplatform (KMP)
-- Compose Multiplatform
-- Shared business logic and data layers
-- Ktor client and cross-platform networking
-- Cross-platform application architecture
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,java" alt="Spring Boot and Java" />
-</p>
-
-- Java
-- Spring Boot
-- Spring Data JPA
-- Hibernate and ORM
-- REST API development
-- Entity relationships and database persistence
-- Layered architecture (Controller, Service and Repository)
-- DTOs and request/response modelling
-- Backend application development
-
-### Databases & Data Management
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase" alt="MySQL, PostgreSQL, MongoDB, SQLite and Firebase" />
-</p>
-
-- **Relational:** MySQL, PostgreSQL, SQLite and Room
-- **NoSQL:** MongoDB and Firebase Firestore
-- Database design and modelling
-- Data integrity and relationships
-- SQL queries and database operations
-- Data persistence and synchronization
-- Database management and administration
-
-### Development Tools & Practices
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gradle,idea,androidstudio,linux" alt="Git, GitHub, Gradle, IntelliJ IDEA, Android Studio and Linux" />
-</p>
-
-- Git and GitHub
-- Gradle
-- Android Studio
-- IntelliJ IDEA
-- JUnit and Mockito
-- Clean Code and SOLID principles
-- Modular and maintainable architecture
-- Software testing and debugging
+My core focus is native **Android** engineering with **Kotlin** and **Jetpack Compose**, paired with **Kotlin Multiplatform**, **Java / Spring Boot** REST APIs, and relational and NoSQL databases (**MySQL**, **PostgreSQL**, **MongoDB**, **Room**, and **Firebase**). Alongside shipping applications, I actively sharpen my computer science fundamentals through **LeetCode** and **Princeton University's Algorithms** course on Coursera.
 
 ---
 
 ## What I Build
 
 | Area | Engineering Focus |
-|---|---|
-| **Android Applications** | Modern mobile applications using Kotlin, Jetpack Compose and Clean Architecture. |
-| **Cross-platform Applications** | Shared business logic and multiplatform development using Kotlin Multiplatform. |
-| **Backend Systems** | RESTful backend services, business logic and persistence using Java and Spring Boot. |
-| **Database Systems** | Relational and NoSQL database design, data modelling and management. |
-| **Software Architecture** | Maintainable, modular and scalable application architecture. |
+| :--- | :--- |
+| **Android Applications** | Modern mobile apps using Kotlin, Jetpack Compose, Clean Architecture / MVVM, Coroutines & Flow, Hilt, Room, Paging 3, and WorkManager. |
+| **Kotlin Multiplatform** | Shared business and data layers, Compose Multiplatform, and Ktor client networking across targets. |
+| **Backend Systems** | RESTful services, layered architecture, DTOs, and ORM persistence using Java, Spring Boot, Spring Data JPA, and Hibernate. |
+| **Databases & Architecture** | Relational and NoSQL data modeling, SQL queries, offline-first synchronization, and modular, maintainable code. |
+
+---
+
+## Technical Skills
+
+<details open>
+<summary><strong>Languages & Core Tooling</strong></summary>
+<br>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,idea,gradle,git,github,linux" alt="Kotlin, Java, Android Studio, IntelliJ IDEA, Gradle, Git, GitHub, and Linux" />
+</p>
+
+* **Languages:** Kotlin, Java, SQL
+* **Tools & Testing:** Git, GitHub, Gradle, Android Studio, IntelliJ IDEA, Linux, JUnit, Mockito, Clean Code & SOLID principles
+
+</details>
+
+<details open>
+<summary><strong>Android & Kotlin Multiplatform</strong></summary>
+<br>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" />
+</p>
+
+* **Android:** Kotlin, Jetpack Compose, Android SDK, Material Design 3, MVVM & Clean Architecture, Hilt, Coroutines, Flow & StateFlow, Retrofit, Paging 3 & RemoteMediator, WorkManager, offline-first design
+* **Kotlin Multiplatform:** Kotlin Multiplatform (KMP), Compose Multiplatform, shared business & data layers, Ktor client networking
+
+</details>
+
+<details open>
+<summary><strong>Backend & Databases</strong></summary>
+<br>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,mysql,postgres,mongodb,sqlite" alt="Spring, MySQL, PostgreSQL, MongoDB, and SQLite" />
+</p>
+
+* **Backend:** Java, Spring Boot, Spring Data JPA, Hibernate & ORM, REST APIs, layered architecture (Controller, Service, Repository), DTOs & request/response modeling
+* **Databases:** MySQL, PostgreSQL, SQLite, Room, MongoDB, Firebase Firestore, schema & relationship design, data synchronization
+
+</details>
 
 ---
 
 ## Featured Projects
 
-### 1. Chama Trust – Group Financial Management System
+### 1. Chama Trust — Group Financial Management System
+A financial management app built to bring transparency, accountability, and reliable record-keeping to community savings groups.
 
-A financial management application designed to improve transparency, accountability and record-keeping in community savings groups.
+* **Stack:** Kotlin, Jetpack Compose, Clean Architecture, Room, Firebase, Hilt, WorkManager
+* **Highlights:** Member contribution and savings tracking, financial ledger, meeting summaries, beneficiary selection and contribution cycles, role-based administration, and offline storage with background sync.
+* **Focus:** Offline-first architecture, local persistence, and reliable financial synchronization.
 
-**Technology Stack:** Kotlin, Jetpack Compose, Room, Firebase, Hilt, WorkManager and Clean Architecture.
+### 2. ShopSmart — E-Commerce Mobile Application
+An Android shopping app focused on product discovery, smooth pagination, and offline-friendly local caching.
 
-**Key Features:**
-- Member contributions and
+* **Stack:** Kotlin, Jetpack Compose, Room, Retrofit, Coroutines, StateFlow, Paging 3, RemoteMediator
+* **Highlights:** Paginated catalog browsing, REST API integration, local product caching, offline browsing, and reactive UI state management.
+* **Focus:** Remote-to-local data synchronization, pagination, and reactive state handling.
+
+### 3. ShopEasy — E-Commerce Backend System
+A server-side commerce backend built to power client applications with structured APIs and multi-database persistence.
+
+* **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, MySQL, PostgreSQL, MongoDB
+* **Highlights:** Layered backend architecture, RESTful endpoints, DTO modeling, entity relationships, and relational/NoSQL data persistence.
+* **Focus:** Scalable API design, domain modeling, and database persistence.
+
+---
+
+## Algorithms & Continuous Growth
+
+* **LeetCode & Coursera:** Solving algorithmic problems in Java and studying algorithm design and analysis via **Princeton University's Algorithms** course on Coursera.
+* **Core Topics:** Arrays & Strings, HashMaps & HashSets, Linked Lists, Stacks & Queues, Trees & BSTs, Heaps & Priority Queues, Sorting & Searching, Recursion & Backtracking, Graphs, Dynamic Programming, and Big-O time/space analysis.
+* **Ongoing Priorities:** Deepening expertise in Android architecture, Kotlin Multiplatform & Compose Multiplatform, enterprise Spring Boot backends, and query/database optimization.
+
+---
+
+## GitHub Stats
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlexMaina703&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub contribution statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexMaina703&layout=compact&theme=transparent&hide_border=true" alt="Most used programming languages" />
+</p>
+
+---
+
+## Let's Connect
+
+Open to software engineering collaborations, team roles, and opportunities across **Android**, **Kotlin Multiplatform**, and **backend engineering**.
+
+<p align="left">
+  <a href="mailto:alexmaina703@gmail.com">
+    <img src="https://img.shields.io/badge/Email-alexmaina703%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an email" />
+  </a>
+  <a href="https://github.com/AlexMaina703">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub" />
+  </a>
+</p>
+
+*Building software. Understanding systems. Solving problems. Growing as an engineer.*
