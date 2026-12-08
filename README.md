@@ -4,12 +4,25 @@
 
 <p align="left">
   <a href="mailto:alexmaina703@gmail.com">
-    <img src="https://img.shields.io/badge/Email-alexmaina703%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-alexmaina703%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/AlexMaina703">
-    <img src="https://img.shields.io/badge/GitHub-AlexMaina703-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-AlexMaina703-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+</p>
+
+<p align="left">
   <img src="https://img.shields.io/badge/Location-Kenya-008000?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Kenya" />
+  <img src="https://img.shields.io/badge/Focus-Android%20%7C%20KMP%20%7C%20Spring%20Boot-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Focus: Android, KMP, Spring Boot" />
+  <img src="https://img.shields.io/badge/Community-GDG%20Nyeri%20Mentor-4285F4?style=flat-square&logo=google&logoColor=white" alt="GDG Nyeri Mentor" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=flat-square" alt="Open to Opportunities" />
+  <img src="https://komarev.com/ghpvc/?username=AlexMaina703&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
