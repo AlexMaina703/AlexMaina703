@@ -1,3 +1,5 @@
+<div id="top"></div>
+
 # Alex Maina Njeri
 
 **Software Engineer** · **Android & Kotlin Multiplatform** · **Java & Spring Boot Backend**
@@ -9,12 +11,10 @@
   <a href="https://github.com/AlexMaina703">
     <img src="https://img.shields.io/badge/GitHub-AlexMaina703-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="#featured-projects">
+    <img src="https://img.shields.io/badge/Projects-View%20Work-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Featured Projects" />
   </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
+  <img src="https://img.shields.io/badge/LeetCode-DSA%20in%20Java-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
 </p>
 
 <p align="left">
@@ -56,8 +56,8 @@ My core focus is native **Android** engineering with **Kotlin** and **Jetpack Co
   <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,idea,gradle,git,github,linux" alt="Kotlin, Java, Android Studio, IntelliJ IDEA, Gradle, Git, GitHub, and Linux" />
 </p>
 
-* **Languages:** Kotlin, Java, SQL
-* **Tools & Testing:** Git, GitHub, Gradle, Android Studio, IntelliJ IDEA, Linux, JUnit, Mockito, Clean Code & SOLID principles
+- **Languages:** Kotlin, Java, SQL
+- **Tools & Practices:** Git, GitHub, Gradle, Android Studio, IntelliJ IDEA, Linux, JUnit, Mockito, Clean Code & SOLID principles
 
 </details>
 
@@ -66,11 +66,11 @@ My core focus is native **Android** engineering with **Kotlin** and **Jetpack Co
 <br>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase" alt="Kotlin, Android Studio, and Firebase" />
 </p>
 
-* **Android:** Kotlin, Jetpack Compose, Android SDK, Material Design 3, MVVM & Clean Architecture, Hilt, Coroutines, Flow & StateFlow, Retrofit, Paging 3 & RemoteMediator, WorkManager, offline-first design
-* **Kotlin Multiplatform:** Kotlin Multiplatform (KMP), Compose Multiplatform, shared business & data layers, Ktor client networking
+- **Android:** Kotlin, Jetpack Compose, Android SDK, Material Design 3, MVVM & Clean Architecture, Hilt, Coroutines, Flow & StateFlow, Retrofit, Paging 3 & RemoteMediator, WorkManager, offline-first design
+- **Kotlin Multiplatform:** Kotlin Multiplatform (KMP), Compose Multiplatform, shared business & data layers, Ktor client networking
 
 </details>
 
@@ -79,11 +79,11 @@ My core focus is native **Android** engineering with **Kotlin** and **Jetpack Co
 <br>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,mysql,postgres,mongodb,sqlite" alt="Spring, MySQL, PostgreSQL, MongoDB, and SQLite" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,mongodb,sqlite,postman" alt="Java, Spring, MySQL, PostgreSQL, MongoDB, SQLite, and Postman" />
 </p>
 
-* **Backend:** Java, Spring Boot, Spring Data JPA, Hibernate & ORM, REST APIs, layered architecture (Controller, Service, Repository), DTOs & request/response modeling
-* **Databases:** MySQL, PostgreSQL, SQLite, Room, MongoDB, Firebase Firestore, schema & relationship design, data synchronization
+- **Backend:** Java, Spring Boot, Spring Data JPA, Hibernate & ORM, REST APIs, layered architecture (Controller, Service, Repository), DTOs & request/response modeling
+- **Databases:** MySQL, PostgreSQL, SQLite, Room, MongoDB, Firebase Firestore, schema & relationship design, data synchronization
 
 </details>
 
@@ -92,33 +92,33 @@ My core focus is native **Android** engineering with **Kotlin** and **Jetpack Co
 ## Featured Projects
 
 ### 1. Chama Trust — Group Financial Management System
-A financial management app built to bring transparency, accountability, and reliable record-keeping to community savings groups.
+> Financial management app built to bring transparency, accountability, and reliable record-keeping to community savings groups.
 
-* **Stack:** Kotlin, Jetpack Compose, Clean Architecture, Room, Firebase, Hilt, WorkManager
-* **Highlights:** Member contribution and savings tracking, financial ledger, meeting summaries, beneficiary selection and contribution cycles, role-based administration, and offline storage with background sync.
-* **Focus:** Offline-first architecture, local persistence, and reliable financial synchronization.
+- **Stack:** `Kotlin` · `Jetpack Compose` · `Clean Architecture` · `Room` · `Firebase` · `Hilt` · `WorkManager`
+- **Highlights:** Member contribution and savings tracking, financial ledger, meeting summaries, beneficiary selection and contribution cycles, role-based administration, and offline storage with background sync.
+- **Engineering Focus:** Offline-first architecture, local persistence, and reliable financial synchronization.
 
 ### 2. ShopSmart — E-Commerce Mobile Application
-An Android shopping app focused on product discovery, smooth pagination, and offline-friendly local caching.
+> Android shopping app focused on product discovery, smooth pagination, and offline-friendly local caching.
 
-* **Stack:** Kotlin, Jetpack Compose, Room, Retrofit, Coroutines, StateFlow, Paging 3, RemoteMediator
-* **Highlights:** Paginated catalog browsing, REST API integration, local product caching, offline browsing, and reactive UI state management.
-* **Focus:** Remote-to-local data synchronization, pagination, and reactive state handling.
+- **Stack:** `Kotlin` · `Jetpack Compose` · `Room` · `Retrofit` · `Coroutines` · `StateFlow` · `Paging 3` · `RemoteMediator`
+- **Highlights:** Paginated catalog browsing, REST API integration, local product caching, offline browsing, and reactive UI state management.
+- **Engineering Focus:** Remote-to-local data synchronization, pagination, and reactive state handling.
 
 ### 3. ShopEasy — E-Commerce Backend System
-A server-side commerce backend built to power client applications with structured APIs and multi-database persistence.
+> Server-side commerce backend built to power client applications with structured APIs and multi-database persistence.
 
-* **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, MySQL, PostgreSQL, MongoDB
-* **Highlights:** Layered backend architecture, RESTful endpoints, DTO modeling, entity relationships, and relational/NoSQL data persistence.
-* **Focus:** Scalable API design, domain modeling, and database persistence.
+- **Stack:** `Java` · `Spring Boot` · `Spring Data JPA` · `Hibernate` · `MySQL` · `PostgreSQL` · `MongoDB`
+- **Highlights:** Layered backend architecture, RESTful endpoints, DTO modeling, entity relationships, and relational/NoSQL data persistence.
+- **Engineering Focus:** Scalable API design, domain modeling, and database persistence.
 
 ---
 
 ## Algorithms & Continuous Growth
 
-* **LeetCode & Coursera:** Solving algorithmic problems in Java and studying algorithm design and analysis via **Princeton University's Algorithms** course on Coursera.
-* **Core Topics:** Arrays & Strings, HashMaps & HashSets, Linked Lists, Stacks & Queues, Trees & BSTs, Heaps & Priority Queues, Sorting & Searching, Recursion & Backtracking, Graphs, Dynamic Programming, and Big-O time/space analysis.
-* **Ongoing Priorities:** Deepening expertise in Android architecture, Kotlin Multiplatform & Compose Multiplatform, enterprise Spring Boot backends, and query/database optimization.
+- **LeetCode & Coursera:** Solving algorithmic problems in Java and studying algorithm design and analysis via **Princeton University's Algorithms** course on Coursera.
+- **Core Topics:** Arrays & Strings, HashMaps & HashSets, Linked Lists, Stacks & Queues, Trees & BSTs, Heaps & Priority Queues, Sorting & Searching, Recursion & Backtracking, Graphs, Dynamic Programming, and Big-O time/space analysis.
+- **Ongoing Priorities:** Deepening expertise in Android architecture, Kotlin Multiplatform & Compose Multiplatform, enterprise Spring Boot backends, and query/database optimization.
 
 ---
 
@@ -141,6 +141,9 @@ Open to software engineering collaborations, team roles, and opportunities acros
   </a>
   <a href="https://github.com/AlexMaina703">
     <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub" />
+  </a>
+  <a href="#top">
+    <img src="https://img.shields.io/badge/Back%20to%20Top-%E2%86%91-555555?style=for-the-badge" alt="Back to Top" />
   </a>
 </p>
 
