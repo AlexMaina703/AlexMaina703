@@ -122,12 +122,14 @@ My core focus is native **Android** engineering with **Kotlin** and **Jetpack Co
 
 ---
 
-## GitHub Stats
+## GitHub Snapshot
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlexMaina703&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub contribution statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexMaina703&layout=compact&theme=transparent&hide_border=true" alt="Most used programming languages" />
-</p>
+| Metric | Details |
+| :--- | :--- |
+| **GitHub Profile** | [github.com/AlexMaina703](https://github.com/AlexMaina703) |
+| **Primary Languages** | Kotlin · Java · SQL |
+| **Core Stack** | Jetpack Compose · Kotlin Multiplatform · Spring Boot · Room · PostgreSQL / MySQL |
+| **Architecture & Focus** | Clean Architecture · MVVM · Offline-First Sync · REST APIs |
 
 ---
 
